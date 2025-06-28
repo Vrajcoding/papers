@@ -4,10 +4,10 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "dev:css": "tailwindcss -i ./public/css/tailwind.css -o ./public/css/style.css --watch",
-    "dev:server": "cross-env DEBUG=app:* nodemon app.js",
-    "dev": "concurrently \"npm run dev:css\" \"npm run dev:server\"",
-    "start": "node app.js"
+    "dev:css": "node init && tailwindcss -i ./public/css/tailwind.css -o ./public/css/style.css --watch",
+    "dev:server": "node init && cross-env DEBUG=app:* nodemon app.js",
+    "dev": "node init && concurrently \"npm run dev:css\" \"npm run dev:server\"",
+    "start": "node init && node app.js"
   },
   "keywords": [],
   "author": "",
